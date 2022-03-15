@@ -2,6 +2,19 @@
 
 ### Nivi Service is a back-end on GraphQL for ISS App
 
+## instalation
+
+### installations dependences
+```bash
+npm install
+```
+
+### launch prog
+```bash
+npm start
+```
+
+
 ## Here you can find all informations of all query or mutations:
 
 * [Login](https://github.com/Nilex-x/NiVi_Service/wiki/Login): Login user to verify clef autologin
