@@ -3,15 +3,15 @@
 ## Query
 
 ```
-query GetAllModule($keyAuth: String!, $scolaryear: String!, $codemodule: String!, $codeinstance: String!) {
+query GetModuleDetail($keyAuth: String!, $scolaryear: String!, $codemodule: String!, $codeinstance: String!) {
   GetModuleDetail(KeyAuth: $keyAuth, scolaryear: $scolaryear, codemodule: $codemodule, codeinstance: $codeinstance) {
     title
     end_register
     closed
+    opened
+    credits
     description
     competence
-    credits
-    opened
     resp {
       title
       picture
@@ -24,18 +24,18 @@ query GetAllModule($keyAuth: String!, $scolaryear: String!, $codemodule: String!
       title
       description
       type_title
-      end_register
       deadline
+      end_register
       end
       register
-      project_title
       id_projet
+      project_title
     }
     studentRegistered {
-      login
-      name
-      picture
       promo
+      picture
+      name
+      login
     }
     file
   }
@@ -50,3 +50,6 @@ query GetAllModule($keyAuth: String!, $scolaryear: String!, $codemodule: String!
 | scolaryear   | String      | "2021"             |
 | codemodule   | String      | "B-CCP-400"        |
 | codeinstance | String      | "TLS-4-1"          |
+
+## Return Value
+
