@@ -44,6 +44,9 @@ query GetAllModule($keyAuth: String!, $scolaryear: String!, $codemodule: String!
 
 ## Arguments
 
-| Args        | Type        | Example            |
-| ----------- | ----------- | -------------------|
-| keyAuth     | String      | "auth-XXXXXXXXXXX" |
+| Args         | Type        | Example            |
+| ------------ | ----------- | -------------------|
+| keyAuth      | String      | "auth-XXXXXXXXXXX" |
+| scolaryear   | String      | "2021"             |
+| codemodule   | String      | "B-CCP-400"        |
+| codeinstance | String      | "TLS-4-1"          |
