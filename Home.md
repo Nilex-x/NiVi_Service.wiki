@@ -23,3 +23,8 @@ npm start
 * [GetModuleDetails](https://github.com/Nilex-x/NiVi_Service/wiki/GetModuleDestails): Get details of module given
 * [GetDayEvent](https://github.com/Nilex-x/NiVi_Service/wiki/GetDayEvent): Get all event for day given
 
+
+## Todo List
+
+- [ ] finish the project wiki
+
