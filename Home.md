@@ -1,5 +1,10 @@
-Welcome to the NiVi Service wiki!
+# Welcome to the NiVi Service wiki!
 
-Nivi Service is a back-end on GraphQL for ISS App
+### Nivi Service is a back-end on GraphQL for ISS App
 
-Here you can find all information of 
+## Here you can find all informations of all query or mutations:
+
+* Login: Login user to verify clef autologin
+* GetUserInfo: Get all user informations about user
+
+
