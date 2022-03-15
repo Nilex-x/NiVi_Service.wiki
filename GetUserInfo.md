@@ -1,4 +1,4 @@
-# Query GetUserInfo
+# GetUserInfo Query
 
 ## Query
 
