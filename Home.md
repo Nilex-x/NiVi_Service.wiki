@@ -7,4 +7,6 @@
 * [Login](https://github.com/Nilex-x/NiVi_Service/wiki/Login): Login user to verify clef autologin
 * [GetUserInfo](https://github.com/Nilex-x/NiVi_Service/wiki/GetUserInfo): Get all user informations about user
 * [GetModules](https://github.com/Nilex-x/NiVi_Service/wiki/GetModules): Get all module of user available
+* [GetModuleDetails](https://github.com/Nilex-x/NiVi_Service/wiki/GetModuleDestails): Get details of module given
+* [GetDayEvent](https://github.com/Nilex-x/NiVi_Service/wiki/GetDayEvent): Get all event for day given
 
