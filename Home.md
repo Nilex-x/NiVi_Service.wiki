@@ -6,5 +6,5 @@
 
 * [Login](https://github.com/Nilex-x/NiVi_Service/wiki/Login): Login user to verify clef autologin
 * [GetUserInfo](https://github.com/Nilex-x/NiVi_Service/wiki/GetUserInfo): Get all user informations about user
-
+* [GetModules](https://github.com/Nilex-x/NiVi_Service/wiki/GetModules): Get all module of user available
 
