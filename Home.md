@@ -5,6 +5,6 @@
 ## Here you can find all informations of all query or mutations:
 
 * [Login](https://github.com/Nilex-x/NiVi_Service/wiki/Login): Login user to verify clef autologin
-* GetUserInfo: Get all user informations about user
+* [GetUserInfo](https://github.com/Nilex-x/NiVi_Service/wiki/GetUserInfo): Get all user informations about user
 
 
