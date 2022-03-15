@@ -62,7 +62,7 @@ type Resp {
 }
 ```
 
-## Activites
+## Activites Type
 ```
 type activites {
     codeacti: String
